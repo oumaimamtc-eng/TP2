@@ -1,0 +1,204 @@
+*{cursor:url(C:\Users\Admin\tp2\public\images\mymagic.png),auto}
+body{
+  position: relative;
+}
+body::before{font-family: Arial, Helvetica, sans-serif;
+     background-image: url(C:\Users\Admin\tp2\src\mybooks.jpg);
+     color: #5E2A2B;
+     opacity: 0.5;
+     content: "";
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background-size: cover;
+     background-position: center;
+     opacity: 0.7;
+     z-index: -1;   
+}
+.header_title {
+  font-size:32px;
+  font-weight: 700;
+  background: linear-gradient(85deg, #3d1010,#3d1010,#ebfaa2);
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 20px rgb(236, 207, 127);
+  letter-spacing: 1px;
+}
+
+.footer { background: #632b16b1;
+     padding: 0.75rem;
+     margin-top: auto;
+     color: white;     
+}
+
+.ajouter-form {background: white;
+  width: 60%;
+  margin: auto;
+  opacity: 0.8;
+  padding: 1rem;
+  border-radius:6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  margin-bottom: 1rem; }
+.ajouter-form .row {margin-bottom: 0.6rem;}
+.ajouter-form label {display:block;
+  margin-bottom: 0.25rem; }
+.ajouter-form input,select {width: 90%;
+  padding: 0.45rem;}
+.form-actions {display:flex;
+  gap:0.5rem;
+  margin-top:0.5rem; }
+.dashed-list {background: white;
+     padding: 0.75rem;
+     border-radius:6px;
+     margin-bottom: 1rem; 
+    opacity: 0.7;
+    }
+.table-list table {width:100%;
+     border-collapse: collapse;
+     background: white;
+     opacity: 0.7;
+     }
+.table-list th, .table-list td {
+     padding: 0.5rem;
+     border: 1px solid #C9A99A;
+     text-align: left; }
+.livre-img {width: 90%;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;}
+.livre_card { width: 250px;
+     height: 420px;
+  background-color: white;
+  opacity: 0.8;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+input,select {
+  height: 35px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 6px 10px rgb(38, 40, 33);
+}
+.livre_card:hover{transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  opacity: 1;
+}
+.livre-title{ color:#5E2A2B; 
+  font-size: 10px;
+}
+.livre-price { min-width:70px; text-align:right; }
+.pagination { margin-top: 1rem; display:flex; gap:0.3rem; align-items:center; }
+.pagination button { padding:0.4rem 0.6rem; }
+.pagination .pager { color:white;
+}
+button {
+  height: 32px;
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #5E2A2B;
+  color: white;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #C9A99A;
+}
+.livre_body{display: flex;
+     flex-direction: row;
+     justify-content: space-between;}
+
+.leaves {
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.leaf {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-image: url('C:\Users\Admin\tp2\public\images\war9a2_e2.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+  animation: fall 6s linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-100px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+.header_img{
+  padding: 0;
+  margin: 0;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  box-shadow: 1px 2px 6px #5E2A2B;
+}
+.header-filter {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  align-items: center;
+  padding: 15px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.books-grid {
+  display: flex;
+  justify-content: space-between;
+}
+.filter-item{
+  display: flex;
+  flex-direction: row;
+  justify-content:flex-end;
+  font-size: medium;
+  color: rgb(25, 18, 18);
+}
+.search-input {
+  position: relative;
+  display: inline-block;
+}
+
+.search-input .icon {
+  position: absolute;
+  left: 8px;
+  top: 30%;
+  transform: translateY(-50%);
+}
+
+.search-input input {
+  padding-left: 28px;
+  height: 28px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.views{
+  margin: 20px;
+}
+.views h2{
+  color: #3d1010;
+}
+.filter-item label{margin: 10px;}
